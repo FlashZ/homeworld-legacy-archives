@@ -24,7 +24,7 @@ This section of The Homeworld Legacy Archives details essential software and gui
 ## Homeworld 1 & Cataclysm Specific Tools
 
 *   **Map Editors & Utilities:**
-    *   **Missionman:** The original map editor. *Recovered from the Italian retail CD ("Homeworld", volume label "NEW", 1999). Full package now hosted here: [MMSetup.exe installer](../files/MMSetup.exe) or the pre-installed [missionman folder](../files/missionman/) (editor + `mission.mdr` object database + `Objects/` libraries + `Mission.doc` manual). Tested working under Wine.*
+    *   **Missionman:** The original map editor. *Recovered from the Italian "Giochi per il mio Computer" magazine cover CD n.9 (Sept 2002, [archive.org item](https://archive.org/details/Homeworld_IT_GMC)), which contained the full Italian Homeworld with the MissionMan installer (files dated Aug 1999). Full package now hosted here: [MMSetup.exe installer](../files/MMSetup.exe) or the pre-installed [missionman folder](../files/missionman/) (editor + `mission.mdr` object database + `Objects/` libraries + `Mission.doc` manual). Tested working under Wine.*
     *   **Homeworld Map Maker's Guide / Primers:**
         *   Available from [HomeworldAccess.net's Map-Makers Archive download](https://www.homeworldaccess.net/infusions/downloads/downloads.php?cat_id=14&download_id=142).
     *   **Relic's Background Tool of the Geeks (BTG Editor - from initial data):** `HW1_-_BTG_background_editor.zip`. Used for creating 2D map backgrounds.

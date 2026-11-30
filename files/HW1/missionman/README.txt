@@ -1,5 +1,6 @@
 MissionMan - Homeworld Map Editor (Relic/Sierra, 1999)
-Recuperato dal CD retail italiano "Homeworld" (volume "NEW", GWMC/IT)
+Recuperato dal CD "Homeworld italiano" (Giochi per il mio Computer n.9, set 2002)
+Item archive.org: https://archive.org/details/Homeworld_IT_GMC
 ========================================================
 
 CONTENUTO
