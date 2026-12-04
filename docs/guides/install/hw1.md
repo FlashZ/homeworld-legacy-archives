@@ -101,6 +101,7 @@ This section of The Homeworld Legacy Archives covers the original game, released
 *   **Recorded Game Viewers:**
     *   **Crusty Viewer (by Crusty-OMO):** From initial data [Download Crusty Viewer](files/crustyv.exe). Stats viewer. Win10+: XP SP2 compat.
     *   **SLS Viewer (Recorded Game Viewer by Ultra-SLS):** [Download SLS Viewer](files/sls_viewer.zip).
+*   **Missionman (Map Editor, recovered 2026-11):** The original map editor, long thought lost. Recovered from the Italian "Giochi per il mio Computer" magazine cover CD n.9 (Sept 2002) — the full Italian Homeworld item is preserved at [archive.org/details/Homeworld_IT_GMC](https://archive.org/details/Homeworld_IT_GMC). Full package in [missionman/](files/missionman/) (editor, `mission.mdr` object database, `Objects/` libraries, `Mission.doc` manual) plus the original [MMSetup.exe installer](files/MMSetup.exe). Runs under Wine.
 
 ## Browser-Based Homeworld
 

@@ -3,8 +3,7 @@
 This section of The Homeworld Legacy Archives outlines specific information and contributions actively sought. Help us make this the most comprehensive Homeworld resource! Submit contributions via Pull Requests to the [GitHub repository](https://github.com/FlashZ/homeworld-legacy-archives).
 
 *   **Original File Sources & Verification (from initial data):**
-    *   **Urgent:** Trace origins and verify contents/safety of:
-        *   `mission.mdr`, `Description.txt`, `distfiles.rar` (Missionman example files) - Find the Missionman tool itself.
+    *   ~~`mission.mdr`, `Description.txt`, `distfiles.rar` (Missionman example files) - Find the Missionman tool itself.~~ **DONE (2026-11-29):** Missionman recovered in full from the Italian "Giochi per il mio Computer" magazine cover CD n.9 (Sept 2002, full item at [archive.org/details/Homeworld_IT_GMC](https://archive.org/details/Homeworld_IT_GMC)) — installer `MMSetup.exe`, editor, `mission.mdr` object DB and `Objects/` libraries now hosted in `files/HW1/`.
 *   **Comprehensive Mod Documentation:**
     *   For HW1, Cataclysm, HW2 (original): Authors, release dates, detailed feature lists, version history, reliable download links (ModDB, archived personal sites), installation guides, known compatibility issues. Prioritize mods listed in the [Historical Mod Showcase](09_Historical_Mod_Showcase.md).
 *   **Tool Creator Attributions & Tutorials:**
